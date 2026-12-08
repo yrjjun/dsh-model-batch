@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model batch editor",
+    "description": "Adds Batch edit beside Fetch available models in each provider editor. The popup targets that provider and previews selected model changes before saving."
+  }
+}

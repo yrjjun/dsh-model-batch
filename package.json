@@ -1,0 +1,37 @@
+{
+  "name": "@local/dsh-model-batch",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "description": "Select models and safely batch-edit context windows, input types and reasoning-effort options in DeepSeek Harness.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./toolbar": "./toolbar-support.js",
+    "./toolbar/locale/*.json": "./locale/toolbar/*.json",
+    "./toolbar/icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "core.js", "service.js", "client.js", "native-toolbar.js", "toolbar-support.js", "cordis.patch.yml", "locale/**/*.json", "icon.svg", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check index.js && node --check core.js && node --check service.js && node --check client.js && node --check native-toolbar.js && node --check toolbar-support.js"
+  },
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "model", "batch", "context-window", "reasoning-effort"],
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.2-rc.1 <0.3.0"
+    },
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings-models", "@deepseek-ai/dsh-client-locale", "@deepseek-ai/dsh-client-connection"]
+    }
+  }
+}

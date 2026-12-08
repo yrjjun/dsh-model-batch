@@ -1,0 +1,7 @@
+- insert:
+    - id: model-batch-toolbar
+      name: '@local/dsh-model-batch/toolbar'
+      config: {}
+    - id: model-batch
+      name: '@local/dsh-model-batch'
+      config: {}

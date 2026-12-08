@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Native model toolbar bridge",
+    "description": "Adds a guarded batch-edit slot beside the native fetch-models button without rewriting installed DSH files or replacing other extensions."
+  }
+}
